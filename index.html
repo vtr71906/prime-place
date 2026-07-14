@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prime Place — Sites e landing pages que convertem</title>
+  <meta name="description" content="A Prime Place projeta e desenvolve sites e landing pages de alta conversão para empresas que querem transformar visitantes em clientes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-loading">
+
+  <!-- PRELOADER -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <span class="preloader__logo">Prime<span>Place</span></span>
+      <span class="preloader__bar"><i></i></span>
+    </div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo">Prime<span>Place</span></a>
+
+      <nav class="nav" id="nav">
+        <a href="#processo" class="nav__link">Processo</a>
+        <a href="#beneficios" class="nav__link">Benefícios</a>
+        <a href="#projetos" class="nav__link">Projetos</a>
+        <a href="#planos" class="nav__link">Planos</a>
+        <a href="#faq" class="nav__link">FAQ</a>
+      </nav>
+
+      <a href="#" class="btn btn--sm btn--accent whatsapp-link magnetic" target="_blank" rel="noopener">Falar com a equipe</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ══════════ HERO ══════════ -->
+    <section class="hero">
+      <div class="hero__aurora" aria-hidden="true">
+        <span class="aurora aurora--1"></span>
+        <span class="aurora aurora--2"></span>
+        <span class="aurora aurora--3"></span>
+      </div>
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+      <div class="hero__spotlight" id="spotlight" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <span class="badge reveal"><span class="badge__dot"></span>Aceitando novos projetos este mês</span>
+
+          <h1 class="hero__title reveal">
+            Seu site devia trabalhar
+            <span class="grad">tanto quanto você.</span>
+          </h1>
+
+          <p class="hero__subtitle reveal">
+            Criamos sites e landing pages que transformam visitantes em clientes.
+            Estratégia, design e código — entregues rápido, sem enrolação.
+          </p>
+
+          <div class="hero__actions reveal">
+            <a href="#" class="btn btn--lg btn--accent whatsapp-link magnetic" target="_blank" rel="noopener">
+              <span>Quero um site que converte</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#projetos" class="btn btn--lg btn--ghost magnetic">Ver projetos</a>
+          </div>
+
+          <div class="hero__trust reveal">
+            <div class="hero__avatars" aria-hidden="true">
+              <span>CR</span><span>DM</span><span>BA</span><span>+</span>
+            </div>
+            <p><strong>120+ empresas</strong> já entregues · resposta em 1 dia útil</p>
+          </div>
+        </div>
+
+        <!-- Visual: browser mockup with a live mini-landing inside -->
+        <div class="hero__visual reveal" data-tilt>
+          <div class="browser">
+            <div class="browser__bar">
+              <span class="browser__dot"></span>
+              <span class="browser__dot"></span>
+              <span class="browser__dot"></span>
+              <span class="browser__url">seusite.com.br</span>
+            </div>
+            <div class="browser__body">
+              <div class="browser__sweep" aria-hidden="true"></div>
+
+              <div class="mini">
+                <div class="mini__nav">
+                  <span class="mini__logo"></span>
+                  <span class="mini__links"><i></i><i></i><i></i></span>
+                  <span class="mini__cta"></span>
+                </div>
+
+                <div class="mini__hero">
+                  <span class="mini__h1"></span>
+                  <span class="mini__h1 mini__h1--short"></span>
+                  <span class="mini__p"></span>
+                  <span class="mini__btn">Fale conosco</span>
+                </div>
+
+                <div class="mini__chart">
+                  <div class="mini__chart-head">
+                    <span>Conversão</span>
+                    <strong class="mini__delta">+180%</strong>
+                  </div>
+                  <svg viewBox="0 0 400 60" preserveAspectRatio="none" class="mini__spark">
+                    <defs>
+                      <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#0057ff" stop-opacity=".4"/>
+                        <stop offset="100%" stop-color="#0057ff" stop-opacity="0"/>
+                      </linearGradient>
+                      <linearGradient id="sparkLine" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%" stop-color="#0057ff"/>
+                        <stop offset="100%" stop-color="#6a5cff"/>
+                      </linearGradient>
+                    </defs>
+                    <path class="mini__spark-area" d="M0,50 L50,46 L100,40 L150,42 L200,31 L250,25 L300,18 L350,10 L400,3 L400,60 L0,60 Z" fill="url(#sparkFill)"/>
+                    <path class="mini__spark-line" pathLength="100" d="M0,50 L50,46 L100,40 L150,42 L200,31 L250,25 L300,18 L350,10 L400,3" fill="none" stroke="url(#sparkLine)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+
+                <div class="mini__pings" aria-hidden="true">
+                  <span class="ping ping--1">Novo lead</span>
+                  <span class="ping ping--2">Novo lead</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__float hero__float--speed" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m13 2-9 12h7l-1 8 9-12h-7z"/></svg>
+            <div><strong>0.9s</strong><span>carregamento</span></div>
+          </div>
+          <div class="hero__float hero__float--mobile" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+            <div><strong>100%</strong><span>responsivo</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ STATS BAR ══════════ -->
+    <section class="stats">
+      <div class="container stats__grid">
+        <div class="stats__item reveal">
+          <span class="stats__number" data-count-target="120" data-suffix="+">0</span>
+          <span class="stats__label">Sites entregues</span>
+        </div>
+        <div class="stats__item reveal">
+          <span class="stats__number" data-count-target="98" data-suffix="%">0</span>
+          <span class="stats__label">Clientes satisfeitos</span>
+        </div>
+        <div class="stats__item reveal">
+          <span class="stats__number" data-count-target="180" data-prefix="+" data-suffix="%">0</span>
+          <span class="stats__label">Conversão média</span>
+        </div>
+        <div class="stats__item reveal">
+          <span class="stats__number" data-count-target="7" data-suffix=" dias">0</span>
+          <span class="stats__label">Prazo médio</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ MARQUEE ══════════ -->
+    <section class="marquee-wrap" aria-label="Setores atendidos">
+      <p class="marquee__label">Já entregamos para</p>
+      <div class="marquee">
+        <div class="marquee__track">
+          <span>Arquitetura</span><i></i>
+          <span>Consultoria</span><i></i>
+          <span>Fitness</span><i></i>
+          <span>Advocacia</span><i></i>
+          <span>Odontologia</span><i></i>
+          <span>Imobiliárias</span><i></i>
+          <span>E-commerce</span><i></i>
+          <span>Educação</span><i></i>
+          <span>Arquitetura</span><i></i>
+          <span>Consultoria</span><i></i>
+          <span>Fitness</span><i></i>
+          <span>Advocacia</span><i></i>
+          <span>Odontologia</span><i></i>
+          <span>Imobiliárias</span><i></i>
+          <span>E-commerce</span><i></i>
+          <span>Educação</span><i></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ PROBLEMA ══════════ -->
+    <section class="section" id="problema">
+      <div class="container">
+        <div class="head head--center">
+          <p class="eyebrow reveal">O problema</p>
+          <h2 class="head__title" data-lines>Um site bonito que não vende<br />é só um custo bem desenhado.</h2>
+          <p class="head__sub reveal">A maioria dos sites falha nos mesmos quatro pontos. Se algum deles te soa familiar, você está pagando por isso todo mês — em clientes que nunca chegam até você.</p>
+        </div>
+
+        <div class="pains">
+          <div class="pain reveal" data-spot>
+            <span class="pain__n">01</span>
+            <h3>O visitante não entende o que você faz</h3>
+            <p>Ele chega, lê duas linhas confusas e fecha a aba. Você nunca fica sabendo que ele esteve lá.</p>
+          </div>
+          <div class="pain reveal" data-spot>
+            <span class="pain__n">02</span>
+            <h3>O design entrega a idade da empresa</h3>
+            <p>Um layout datado faz você parecer menor do que é — e o concorrente com site melhor leva o cliente.</p>
+          </div>
+          <div class="pain reveal" data-spot>
+            <span class="pain__n">03</span>
+            <h3>Não existe um caminho até você</h3>
+            <p>Sem um botão óbvio de contato, o interessado desiste de procurar e vai para quem facilita a vida dele.</p>
+          </div>
+          <div class="pain reveal" data-spot>
+            <span class="pain__n">04</span>
+            <h3>No celular, tudo quebra</h3>
+            <p>É de onde vem a maior parte do seu tráfego. Se lá a experiência é ruim, o resto pouco importa.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ CONSEQUÊNCIA (dark anchor) ══════════ -->
+    <section class="band">
+      <div class="band__glow" aria-hidden="true"></div>
+      <div class="band__grid-bg" aria-hidden="true"></div>
+      <div class="container band__inner">
+        <p class="eyebrow eyebrow--light reveal">O custo de adiar</p>
+        <h2 class="reveal">Cada semana sem resolver isso é um cliente<br />fechando com outra empresa.</h2>
+        <p class="band__text reveal">Não é sobre "ter um site". É sobre parar de pagar, todo mês, o preço invisível de uma primeira impressão ruim — em anúncio que não converte, em indicação que não confirma, em concorrente que parece mais preparado do que você.</p>
+      </div>
+    </section>
+
+    <!-- ══════════ PROCESSO ══════════ -->
+    <section class="section" id="processo">
+      <div class="container">
+        <div class="head">
+          <p class="eyebrow reveal">Como trabalhamos</p>
+          <h2 class="head__title" data-lines>Quatro etapas. Zero mistério.</h2>
+          <p class="head__sub reveal">Você sabe exatamente o que está acontecendo em cada momento — e fala direto com quem está construindo, do começo ao fim.</p>
+        </div>
+
+        <div class="process">
+          <div class="process__line" aria-hidden="true"><span class="process__line-fill" id="processFill"></span></div>
+          <div class="process__steps">
+            <div class="pstep reveal">
+              <span class="pstep__dot"></span>
+              <span class="pstep__n">01</span>
+              <h3>Briefing</h3>
+              <p>Entendemos seu negócio, seu cliente e sua meta antes de desenhar qualquer tela.</p>
+            </div>
+            <div class="pstep reveal">
+              <span class="pstep__dot"></span>
+              <span class="pstep__n">02</span>
+              <h3>Design</h3>
+              <p>Layout exclusivo para a sua marca, construído para guiar o visitante até a ação.</p>
+            </div>
+            <div class="pstep reveal">
+              <span class="pstep__dot"></span>
+              <span class="pstep__n">03</span>
+              <h3>Desenvolvimento</h3>
+              <p>Código limpo, leve e responsivo. Performance real, não promessa de proposta.</p>
+            </div>
+            <div class="pstep reveal">
+              <span class="pstep__dot"></span>
+              <span class="pstep__n">04</span>
+              <h3>Entrega</h3>
+              <p>Publicamos, testamos junto com você e ajustamos até o resultado fazer sentido.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ BENEFÍCIOS (bento) ══════════ -->
+    <section class="section section--alt" id="beneficios">
+      <div class="container">
+        <div class="head">
+          <p class="eyebrow reveal">Benefícios</p>
+          <h2 class="head__title" data-lines>O que você leva além do site.</h2>
+        </div>
+
+        <div class="bento">
+          <article class="bento__card bento__card--wide reveal" data-tilt data-spot>
+            <div class="bento__body">
+              <h3>Copy escrita para gerar decisão</h3>
+              <p>Nada de texto de preenchimento. Cada headline, benefício e chamada responde — na ordem certa — às perguntas que passam pela cabeça do seu cliente antes de dizer sim.</p>
+            </div>
+            <div class="bento__visual">
+              <div class="copylines">
+                <span class="copyline" style="--w: 88%"></span>
+                <span class="copyline" style="--w: 62%"></span>
+                <span class="copyline" style="--w: 74%"></span>
+                <span class="copyline copyline--cta">Fale conosco →</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento__card reveal" data-tilt data-spot>
+            <div class="gauge">
+              <svg viewBox="0 0 120 120">
+                <circle cx="60" cy="60" r="50" class="gauge__bg"></circle>
+                <circle cx="60" cy="60" r="50" class="gauge__fill"></circle>
+              </svg>
+              <span class="gauge__value">0.9s</span>
+            </div>
+            <div class="bento__body">
+              <h3>Velocidade que segura o visitante</h3>
+              <p>Sites leves de verdade, sem excesso de plugins. A primeira impressão acontece antes de alguém pensar em desistir.</p>
+            </div>
+          </article>
+
+          <article class="bento__card reveal" data-tilt data-spot>
+            <div class="devices" aria-hidden="true">
+              <span class="device device--desk"></span>
+              <span class="device device--tab"></span>
+              <span class="device device--phone"></span>
+            </div>
+            <div class="bento__body">
+              <h3>Impecável em qualquer tela</h3>
+              <p>Testado em celular, tablet e desktop antes de ir ao ar. Onde seu cliente estiver, o site funciona.</p>
+            </div>
+          </article>
+
+          <article class="bento__card bento__card--wide reveal" data-tilt data-spot>
+            <div class="bento__body">
+              <h3>Você fala com quem constrói</h3>
+              <p>Sem central de atendimento, sem fila de ticket, sem intermediário traduzindo errado o que você pediu. Durante e depois do projeto, é conversa direta no WhatsApp.</p>
+            </div>
+            <div class="bento__visual">
+              <div class="chat">
+                <span class="chat__bubble chat__bubble--them">Dá pra deixar o botão mais visível?</span>
+                <span class="chat__bubble chat__bubble--us">Já subi a alteração — dá uma olhada 👍</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ PROJETOS (dark showcase) ══════════ -->
+    <section class="showcase" id="projetos">
+      <div class="showcase__glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="head">
+          <p class="eyebrow eyebrow--light reveal">Projetos</p>
+          <h2 class="head__title head__title--light" data-lines>Resultado é o único portfólio que importa.</h2>
+        </div>
+
+        <div class="works">
+          <article class="work reveal" data-spot>
+            <div class="work__shot">
+              <span class="work__chip">Landing page</span>
+              <div class="work__ui">
+                <span class="work__ui-bar"></span>
+                <span class="work__ui-h"></span>
+                <span class="work__ui-h work__ui-h--s"></span>
+                <span class="work__ui-btn"></span>
+              </div>
+            </div>
+            <div class="work__meta">
+              <h3>Studio Nova — Arquitetura</h3>
+              <p>Captação de projetos residenciais.</p>
+              <span class="work__kpi"><strong>+150%</strong> contatos qualificados</span>
+            </div>
+          </article>
+
+          <article class="work reveal" data-spot>
+            <div class="work__shot">
+              <span class="work__chip">Site institucional</span>
+              <div class="work__ui">
+                <span class="work__ui-bar"></span>
+                <span class="work__ui-grid"><i></i><i></i><i></i><i></i></span>
+                <span class="work__ui-btn"></span>
+              </div>
+            </div>
+            <div class="work__meta">
+              <h3>Vértice — Consultoria</h3>
+              <p>Presença digital com foco em autoridade.</p>
+              <span class="work__kpi"><strong>+90%</strong> tempo médio na página</span>
+            </div>
+          </article>
+
+          <article class="work reveal" data-spot>
+            <div class="work__shot">
+              <span class="work__chip">Lançamento</span>
+              <div class="work__ui">
+                <span class="work__ui-bar"></span>
+                <span class="work__ui-h"></span>
+                <span class="work__ui-spark"></span>
+                <span class="work__ui-btn"></span>
+              </div>
+            </div>
+            <div class="work__meta">
+              <h3>Órbita — Studio Fitness</h3>
+              <p>Landing de lançamento com captação de matrículas.</p>
+              <span class="work__kpi"><strong>+210%</strong> novas matrículas</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ DIFERENCIAIS ══════════ -->
+    <section class="section" id="diferenciais">
+      <div class="container">
+        <div class="head">
+          <p class="eyebrow reveal">Diferenciais</p>
+          <h2 class="head__title" data-lines>Por que não um freelancer avulso — ou fazer sozinho?</h2>
+          <p class="head__sub reveal">As três opções parecem resolver a mesma coisa. Na prática, o que muda é o resultado e o risco.</p>
+        </div>
+
+        <div class="compare reveal">
+          <table class="compare__table">
+            <thead>
+              <tr>
+                <th scope="col"><span class="sr-only">Critério</span></th>
+                <th scope="col" class="hl">Prime Place</th>
+                <th scope="col">Freelancer avulso</th>
+                <th scope="col">Fazer sozinho</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Estratégia de conversão</th>
+                <td class="hl"><span class="tick"></span></td>
+                <td class="mid">Depende</td>
+                <td class="no">—</td>
+              </tr>
+              <tr>
+                <th scope="row">Prazo de entrega definido</th>
+                <td class="hl"><span class="tick"></span></td>
+                <td class="mid">Depende</td>
+                <td class="no">—</td>
+              </tr>
+              <tr>
+                <th scope="row">Suporte depois da entrega</th>
+                <td class="hl"><span class="tick"></span></td>
+                <td class="no">—</td>
+                <td class="no">—</td>
+              </tr>
+              <tr>
+                <th scope="row">Copy focada em vendas</th>
+                <td class="hl"><span class="tick"></span></td>
+                <td class="mid">Depende</td>
+                <td class="no">—</td>
+              </tr>
+              <tr>
+                <th scope="row">Custo do seu tempo</th>
+                <td class="hl">Baixo</td>
+                <td class="mid">Médio</td>
+                <td class="no">Alto</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ DEPOIMENTOS ══════════ -->
+    <section class="section section--alt" id="depoimentos">
+      <div class="container">
+        <div class="head">
+          <p class="eyebrow reveal">Depoimentos</p>
+          <h2 class="head__title" data-lines>Quem trabalhou com a gente, aprova.</h2>
+        </div>
+
+        <div class="quotes">
+          <blockquote class="quote reveal" data-spot>
+            <span class="quote__mark" aria-hidden="true">”</span>
+            <p>Em duas semanas com o novo site, nossos contatos pelo WhatsApp mais que dobraram. Processo rápido e muito profissional.</p>
+            <footer>
+              <span class="avatar">CR</span>
+              <span class="quote__who">Camila Rezende<span>Studio Nova Arquitetura</span></span>
+            </footer>
+          </blockquote>
+          <blockquote class="quote reveal" data-spot>
+            <span class="quote__mark" aria-hidden="true">”</span>
+            <p>Finalmente um site que passa a credibilidade que a nossa empresa merece. O retorno em novos clientes foi imediato.</p>
+            <footer>
+              <span class="avatar">DM</span>
+              <span class="quote__who">Diego Martins<span>Vértice Consultoria</span></span>
+            </footer>
+          </blockquote>
+          <blockquote class="quote reveal" data-spot>
+            <span class="quote__mark" aria-hidden="true">”</span>
+            <p>A landing page de lançamento superou nossa meta de matrículas em menos de um mês. Recomendo de olhos fechados.</p>
+            <footer>
+              <span class="avatar">BA</span>
+              <span class="quote__who">Bruna Aoki<span>Órbita Fitness</span></span>
+            </footer>
+          </blockquote>
+        </div>
+        <p class="disclaimer reveal">Depoimentos ilustrativos com avatares genéricos — substituímos por avaliações reais assim que estiverem disponíveis.</p>
+      </div>
+    </section>
+
+    <!-- ══════════ PLANOS ══════════ -->
+    <section class="section" id="planos">
+      <div class="container">
+        <div class="head head--center">
+          <p class="eyebrow reveal">Planos</p>
+          <h2 class="head__title" data-lines>Escolha o ponto de partida certo.</h2>
+          <p class="head__sub reveal">Sem mensalidade obrigatória, sem fidelidade. Você paga pelo projeto e o site é seu.</p>
+        </div>
+
+        <div class="plans">
+          <article class="plan reveal" data-spot>
+            <h3>Landing Page</h3>
+            <p class="plan__for">Para validar uma oferta ou lançamento.</p>
+            <p class="plan__price"><span>R$</span>1.497</p>
+            <ul class="plan__list">
+              <li>1 página de alta conversão</li>
+              <li>Design exclusivo</li>
+              <li>Otimizada para celular</li>
+              <li>WhatsApp integrado</li>
+              <li>Entrega em até 7 dias</li>
+            </ul>
+            <a href="#" class="btn btn--outline btn--full whatsapp-link magnetic" target="_blank" rel="noopener">Começar por aqui</a>
+          </article>
+
+          <article class="plan plan--featured reveal" data-spot>
+            <span class="plan__badge">Mais escolhido</span>
+            <h3>Site Profissional</h3>
+            <p class="plan__for">Para empresas que querem presença completa.</p>
+            <p class="plan__price"><span>R$</span>2.997</p>
+            <ul class="plan__list">
+              <li>Até 5 páginas</li>
+              <li>Design exclusivo + copywriting</li>
+              <li>SEO básico incluído</li>
+              <li>WhatsApp e redes integrados</li>
+              <li>Entrega em até 14 dias</li>
+            </ul>
+            <a href="#" class="btn btn--accent btn--full whatsapp-link magnetic" target="_blank" rel="noopener">Quero este plano</a>
+          </article>
+
+          <article class="plan reveal" data-spot>
+            <h3>Sob Medida</h3>
+            <p class="plan__for">Para integrações e necessidades específicas.</p>
+            <p class="plan__price plan__price--text">Sob consulta</p>
+            <ul class="plan__list">
+              <li>Projeto personalizado</li>
+              <li>Múltiplas páginas e integrações</li>
+              <li>Otimização contínua (CRO)</li>
+              <li>Suporte e manutenção</li>
+              <li>Prazo definido no briefing</li>
+            </ul>
+            <a href="#" class="btn btn--outline btn--full whatsapp-link magnetic" target="_blank" rel="noopener">Conversar sobre o projeto</a>
+          </article>
+        </div>
+
+        <div class="assurance reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg>
+          <p><strong>Uma rodada de ajustes incluída em todos os planos.</strong> Se algo essencial não sair como combinado no briefing, corrigimos sem custo extra — sem letra miúda.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ FAQ ══════════ -->
+    <section class="section section--alt" id="faq">
+      <div class="container container--narrow">
+        <div class="head head--center">
+          <p class="eyebrow reveal">Dúvidas</p>
+          <h2 class="head__title" data-lines>Perguntas que sempre chegam.</h2>
+        </div>
+
+        <div class="faq">
+          <details class="faq__item reveal">
+            <summary>Quanto tempo leva para o site ficar pronto?<span class="faq__icon"></span></summary>
+            <p>Landing pages saem em até 7 dias e sites profissionais em até 14 dias, contando a partir da aprovação do briefing.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>E se eu não gostar do resultado?<span class="faq__icon"></span></summary>
+            <p>Você acompanha o projeto antes da entrega final e tem uma rodada de ajustes incluída. A ideia é alinhar expectativa durante, não descobrir problema depois.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>O site continua sendo meu depois da entrega?<span class="faq__icon"></span></summary>
+            <p>Sim. Código, domínio e conteúdo são seus. Você não fica dependente da Prime Place para manter o site no ar.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Vocês cuidam de hospedagem e domínio?<span class="faq__icon"></span></summary>
+            <p>Podemos configurar tudo para você, ou integrar com o serviço que já usa. Você escolhe.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Preciso entender de tecnologia para tocar o projeto?<span class="faq__icon"></span></summary>
+            <p>Não. A gente conversa em português, sem jargão. Sua parte é falar sobre o seu negócio — o resto é com a gente.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ CTA FINAL ══════════ -->
+    <section class="cta" id="contato">
+      <div class="cta__glow" aria-hidden="true"></div>
+      <div class="cta__grid-bg" aria-hidden="true"></div>
+      <div class="container cta__inner">
+        <h2 class="reveal">Vamos parar de perder cliente<br />para um site melhor?</h2>
+        <p class="reveal">Me conta em duas frases o que sua empresa faz e o que você espera do site. Eu respondo com os próximos passos — sem enrolação e sem compromisso.</p>
+        <a href="#" class="btn btn--lg btn--white whatsapp-link magnetic reveal" target="_blank" rel="noopener">
+          <span>Falar com a equipe agora</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <p class="cta__note reveal">Resposta em até 1 dia útil · Primeira conversa sem compromisso</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#top" class="logo">Prime<span>Place</span></a>
+        <p>Sites e landing pages de alta conversão para empresas que querem vender mais.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Navegação</h4>
+        <a href="#processo">Processo</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#planos">Planos</a>
+        <a href="#faq">FAQ</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contato</h4>
+        <a href="#" class="whatsapp-link" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:contato@primeplace.com.br">contato@primeplace.com.br</a>
+        <div class="footer__socials">
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7M7 7v.01M11 17v-4a2 2 0 0 1 4 0v4M11 13v4"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; <span id="year"></span> Prime Place. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="#" class="fab whatsapp-link" id="fab" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <span class="fab__ring" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-8.5 8.38 8.5 8.5 0 0 1-4.11-1.05L3 20l1.18-5.37A8.38 8.38 0 0 1 3.5 11.5 8.38 8.38 0 0 1 12 3a8.38 8.38 0 0 1 9 8.5z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
